@@ -16,7 +16,8 @@ A full-stack **MERN** application for managing job applications, featuring secur
 
 # Live Demo
 
-[Job Tracker - Live Demo]
+[Job Tracker - Live Demo](https://job-tracker-to8s.onrender.com)
+
 
 You can log-in with a test account:
 
@@ -75,11 +76,7 @@ MongoDB, Express, React, Node.js
 
 **2. Go to the directory the files are located**
 
-    In the terminal:
-
-    ```powershell
-    cd /job-tracker
-    ```
+    cd job-tracker
 
 **3. Install dependencies**
 
@@ -113,7 +110,5 @@ In the terminal:
 ```powershell
 npm run start
 ```
-
-Now visit the URL: 
-
+Now visit the URL:  
 http://localhost:3000/
