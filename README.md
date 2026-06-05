@@ -30,19 +30,19 @@ pass:  test
 
 ### 📊 Job Statistics Overview  
 Monitor the status of your job applications. 
-![Stats Page](demo/img/stats-page.jpg)
+![Stats Page](demo/img/dashboard.png)
 
 ### 🔍 Browse & Search Jobs  
 View your entire job list with search filters and pagination.
-![All Jobs Page](demo/img/all-jobs-page.jpg)
+![All Jobs Page](demo/img/allJobs.png)
 
 ### ➕ Add New Jobs  
 Submit job entries quickly using a simple input form.
-![Add Job Page](demo/img/add-job-page.jpg)
+![Add Job Page](demo/img/addJobs.png)
 
 ### 👤 Profile Management  
 Update your basic profile information.
-![Profile Page](demo/img/profile-page.jpg)
+![Profile Page](demo/img/profile.png)
 
 # Technologies:
 MongoDB, Express, React, Node.js
